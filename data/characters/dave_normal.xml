@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character y="-170" camy="-150" icon="dave_normal" color="#49105C">
+	<anim name="idle" anim="idle" y="30"/>
+	<anim name="singDOWN" anim="down0" y="7"/>
+	<anim name="singRIGHT" anim="right0" x="52" y="30"/>
+	<anim name="singLEFT" anim="left0" x="76" y="30"/>
+	<anim name="singUP" anim="up0" y="38"/>
+	<anim name="hey" anim="hey" x="8" y="30"/>
+	<anim name="singUPmiss" anim="upmiss" x="-34" y="28"/>
+	<anim name="singDOWNmiss" anim="downmiss" x="-10" y="-7"/>
+	<anim name="singLEFTmiss" anim="leftmiss" x="70" y="18"/>
+	<anim name="singRIGHTmiss" anim="rightmiss" x="68" y="19"/>
+</character>

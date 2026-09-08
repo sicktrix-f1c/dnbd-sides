@@ -1,0 +1,11 @@
+<!DOCTYPE codename-engine-character>
+<character y="-170" camy="-150" icon="dave_insanity">
+	<anim name="idle" anim="idle" y="30"/>
+	<anim name="singDOWN" anim="down" x="45" y="18"/>
+	<anim name="singRIGHT" anim="right" x="52" y="30"/>
+	<anim name="singLEFT" anim="left" x="23" y="34"/>
+	<anim name="singUP" anim="up" x="-22" y="49"/>
+	<anim name="um" anim="event1" x="58" y="30"/>
+	<anim name="scared" anim="event2" x="6" y="43"/>
+	<anim name="scaredLoop" anim="event2loop" x="-13" y="42" loop="true"/>
+</character>

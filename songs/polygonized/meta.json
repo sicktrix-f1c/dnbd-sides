@@ -1,0 +1,14 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "dave_angey",
+	"difficulties": [
+		"NORMAL"
+	],
+	"color": "#7D4FF2",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Polygonized",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 180
+}

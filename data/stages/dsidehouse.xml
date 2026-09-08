@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/dsidehouse/" name="dsidehouse" zoom="0.6">
+	<sprite scrolly="0" x="-600" sprite="sky" y="-300" type="none" scrollx="0.2" name="sky"/>
+	<sprite scrolly="0" x="-400" sprite="clouds" y="-300" type="none" scrollx="0.2" name="clouds"/>
+	<sprite scrolly="0.5" x="-834" sprite="hills" y="-150" type="none" scrollx="0.35" name="stageHills"/>
+	<sprite x="575" scroll="0.35" sprite="tree" y="-150" type="none" name="tree"/>
+	<sprite x="-518" sprite="fence" y="-45" type="none" name="fence"/>
+	<sprite x="-1650" sprite="grass" y="404" type="none" name="grass"/>
+	<girlfriend x="800" scroll="1" y="-60"/>
+	<dad camxoffset="150" x="550" y="270"/>
+	<boyfriend camxoffset="-100" x="1343" y="270"/>
+	<sprite x="-1640" sprite="daveshouse" y="-700" type="none" name="house"/>
+</stage>

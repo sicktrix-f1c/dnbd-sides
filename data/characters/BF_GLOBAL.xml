@@ -1,0 +1,16 @@
+<!DOCTYPE codename-engine-character>
+<character flipX="true" camy="-100" isPlayer="true" color="#E455D8">
+	<anim name="idle" anim="idle" x="1" y="-1"/>
+	<anim name="singDOWN" anim="down0" x="11" y="-37"/>
+	<anim name="singRIGHT" anim="right0" x="-6"/>
+	<anim name="singLEFT" anim="left0" x="44" y="-9"/>
+	<anim name="singUP" anim="up0" x="5" y="19"/>
+	<anim name="hey" anim="hey" x="-29" y="-7"/>
+	<anim name="hit" anim="hit" x="158" y="6"/>
+	<anim name="dodge" anim="dodge" x="-8" y="-3"/>
+	<anim name="scared" anim="scared" x="28" y="-3" loop="true"/>
+	<anim name="singUPmiss" anim="upmiss" x="1" y="19"/>
+	<anim name="singDOWNmiss" anim="downmiss" y="-38"/>
+	<anim name="singLEFTmiss" anim="leftmiss" x="44" y="-8"/>
+	<anim name="singRIGHTmiss" anim="rightmiss" x="-6"/>
+</character>

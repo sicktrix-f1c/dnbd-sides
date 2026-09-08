@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-character>
+<character x="160" y="388" camx="-125" icon="GF_GLOBAL">
+	<anim name="danceLeft" anim="gfidle" y="150" indices="31,0..14"/>
+	<anim name="danceRight" anim="gfidle" y="150" indices="15..30"/>
+	<anim name="sad" anim="gfmiss" y="157"/>
+	<anim name="cheer" anim="gfcheer" y="150"/>
+</character>

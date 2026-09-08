@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character flipX="true" isPlayer="true" icon="BF_GLOBAL" color="#E455D8">
+	<anim name="deathConfirm" anim="gameoverend" x="17" y="61"/>
+	<anim name="deathLoop" anim="gameoverloop" x="17" y="7"/>
+	<anim name="firstDeath" anim="gameoverstart" x="37" y="11"/>
+</character>

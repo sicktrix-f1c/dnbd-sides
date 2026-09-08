@@ -1,0 +1,216 @@
+<!DOCTYPE codename-engine-alphabet-font>
+<alphabetFont fps="12" advance="50" lineGap="75" forceCasing="lower" colorMode="tint" antialiasing="true">
+	<spritesheet>
+		menus/alphabet-bold
+	</spritesheet>
+	<defaultAnim>
+	</defaultAnim>
+	<anim char="0">
+		bold0
+	</anim>
+	<anim char="1">
+		bold1
+	</anim>
+	<anim char="2">
+		bold2
+	</anim>
+	<anim char="3">
+		bold3
+	</anim>
+	<anim char="4">
+		bold4
+	</anim>
+	<anim char="5">
+		bold5
+	</anim>
+	<anim char="6">
+		bold6
+	</anim>
+	<anim char="7">
+		bold7
+	</anim>
+	<anim char="8">
+		bold8
+	</anim>
+	<anim char="9">
+		bold9
+	</anim>
+	<anim char="a">
+		A bold
+	</anim>
+	<anim char="b">
+		B bold
+	</anim>
+	<anim char="c">
+		C bold
+	</anim>
+	<anim char="d">
+		D bold
+	</anim>
+	<anim char="e">
+		E bold
+	</anim>
+	<anim char="f">
+		F bold
+	</anim>
+	<anim char="g">
+		G bold
+	</anim>
+	<anim char="h">
+		H bold
+	</anim>
+	<anim char="i">
+		I bold
+	</anim>
+	<anim char="j">
+		J bold
+	</anim>
+	<anim char="k">
+		K bold
+	</anim>
+	<anim char="l">
+		L bold
+	</anim>
+	<anim char="m">
+		M bold
+	</anim>
+	<anim char="n">
+		N bold
+	</anim>
+	<anim char="o">
+		O bold
+	</anim>
+	<anim char="p">
+		P bold
+	</anim>
+	<anim char="q">
+		Q bold
+	</anim>
+	<anim char="r">
+		R bold
+	</anim>
+	<anim char="s">
+		S bold
+	</anim>
+	<anim char="t">
+		T bold
+	</anim>
+	<anim char="u">
+		U bold
+	</anim>
+	<anim char="v">
+		V bold
+	</anim>
+	<anim char="w">
+		W bold
+	</anim>
+	<anim char="x">
+		X bold
+	</anim>
+	<anim char="y">
+		Y bold
+	</anim>
+	<anim char="z">
+		Z bold
+	</anim>
+	<anim char="à" x="-2" y="0">
+		À bold
+	</anim>
+	<anim char="á" x="2" y="-1">
+		Á bold
+	</anim>
+	<anim char="â">
+		Â bold
+	</anim>
+	<anim char="ã">
+		Ã bold
+	</anim>
+	<anim char="ç">
+		Ç bold
+	</anim>
+	<anim char="é" x="2" y="1">
+		Eaccent1bold
+	</anim>
+	<anim char="ê">
+		Ê bold
+	</anim>
+	<anim char="í">
+		Í bold
+	</anim>
+	<anim char="ñ">
+		Ñ bold
+	</anim>
+	<anim char="ó">
+		Ó bold
+	</anim>
+	<anim char="ô">
+		Ô bold
+	</anim>
+	<anim char="õ" x="2" y="0">
+		Õ bold
+	</anim>
+	<anim char="ú">
+		Ú bold
+	</anim>
+	<anim char="&#039;">
+		APOSTRAPHIE bold
+	</anim>
+	<anim char="&amp;">
+		bold &amp;
+	</anim>
+	<anim char="(">
+		bold (
+	</anim>
+	<anim char=")">
+		bold )
+	</anim>
+	<anim char="[">
+		start parentheses
+	</anim>
+	<anim char="]">
+		END PARENTHESES
+	</anim>
+	<anim char="*">
+		bold *
+	</anim>
+	<anim char="+">
+		bold +
+	</anim>
+	<anim char="-">
+		bold -
+	</anim>
+	<anim char="_">
+		bold -
+	</anim>
+	<anim char=".">
+		PERIOD bold
+	</anim>
+	<anim char="!">
+		EXCLAMATION POINT bold
+	</anim>
+	<anim char="¡">
+		exclamation point FLIPPED
+	</anim>
+	<anim char="?">
+		QUESTION MARK bold0
+	</anim>
+	<anim char="¿">
+		QUESTION MARK bold FLIPPED
+	</anim>
+	<anim char="&lt;">
+		bold right
+	</anim>
+	<anim char="&gt;">
+		bold left
+	</anim>
+	<anim char="^">
+		bold ^
+	</anim>
+	<anim char="~">
+		bold ~
+	</anim>
+	<composite char=":">
+		<component anim="PERIOD bold"/>
+		<component anim="PERIOD bold" x="0" y="50"/>
+	</composite>
+</alphabetFont>

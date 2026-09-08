@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#49105C",
+	"opponentModeAllowed": false,
+	"icon": "dave_insanity",
+	"difficulties": [
+		"NORMAL"
+	],
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Insanity",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 170
+}

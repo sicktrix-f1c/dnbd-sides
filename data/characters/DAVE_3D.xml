@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-140" y="-380" antialiasing="false" camy="-150" icon="dave_angey" color="#7D4FF2">
+	<anim name="idle" anim=".idle"/>
+	<anim name="singDOWN" anim=".down" x="18" y="-4"/>
+	<anim name="singRIGHT" anim=".right" x="155" y="24"/>
+	<anim name="singLEFT" anim=".left" x="-56" y="18"/>
+	<anim name="singUP" anim=".up" x="11" y="-38"/>
+</character>
