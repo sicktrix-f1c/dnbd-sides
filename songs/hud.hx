@@ -1,6 +1,5 @@
 import flixel.util.FlxStringUtil;
 import funkin.game.ComboRating;
-import funkin.game.PlayState;
 
 function create() {
 	comboRatings = [
