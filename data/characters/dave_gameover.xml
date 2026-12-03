@@ -1,6 +1,6 @@
 <!DOCTYPE codename-engine-character>
-<character icon="dave_normal" color="#49105C">
+<character isPlayer="true" icon="dave_normal" color="#49105C">
 	<anim name="deathConfirm" anim="gameoverend" x="37" y="51"/>
-	<anim name="deathLoop" anim="gameoverloop" x="37" y="11"/>
-	<anim name="startDeath" anim="gameoverstart" x="37" y="11"/>
+	<anim name="deathLoop" anim="gameoverloop" x="37" y="11" loop="true"/>
+	<anim name="firstDeath" anim="gameoverstart" x="37" y="11"/>
 </character>

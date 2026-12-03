@@ -3,7 +3,7 @@ import flixel.addons.display.FlxBackdrop;
 function postCreate() {
 	levelDifficulty.visible = deathCounter.visible = false;
 
-	var gridBG:FlxBackdrop = new FlxBackdrop(Paths.image('game/checkeredBG'));
+	var gridBG:FlxBackdrop = new FlxBackdrop(Paths.image('menus/pause/checkeredBG'));
 	gridBG.alpha = 0;
 	gridBG.velocity.set(50, 50);
 	gridBG.scrollFactor.set();

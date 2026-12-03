@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/dsidevoid/" name="dsidevoid" zoom="0.6">
+	<sprite antialiasing="false" x="-1500" sprite="3Dvoid_Dsides" type="none" scale="5" name="3Dvoid_Dsides"/>
+	<sprite antialiasing="false" x="600" sprite="dna" scale="4" name="dna"/>
+	<girlfriend x="300" y="-60"/>
+	<dad camxoffset="150" x="50" y="270"/>
+	<boyfriend camxoffset="-100" x="843" y="270"/>
+</stage>

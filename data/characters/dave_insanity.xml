@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-character>
-<character y="-170" camy="-150" icon="dave_insanity">
+<character y="-170" camy="-150" color="#49105C">
 	<anim name="idle" anim="idle" y="30"/>
 	<anim name="singDOWN" anim="down" x="45" y="18"/>
 	<anim name="singRIGHT" anim="right" x="52" y="30"/>
